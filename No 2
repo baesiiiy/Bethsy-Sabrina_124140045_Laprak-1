@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+void operasi(int *a, int *b, int c){ // operasi dengan pointer
+    *a = 0; // penjumlahan kuadrat
+    *b = 1; // perkalian bilangan ganjil
+    
+    for(int n = 1; n <= c; n++){
+        *a += n * n; // jumlah kuadrat
+        *b += (2 * n - 1); // perkalian bilangan ganjil
+    }
+}
+
+int main(){
+    int c, sumkuadrat, kaliganjil;
+    
+    cout << "Masukkan nilai c: ";
+    cin >> c;
+    
+    operasi(&sumkuadrat, &kaliganjil, c);
+    
+    cout << "Jumlah bilangan kuadrat " << c << " = " << sumkuadrat << endl;
+    cout << "perkalian bilangan ganjil " << c << " = " << kaliganjil << endl;
+    
+    return 0;
+}
